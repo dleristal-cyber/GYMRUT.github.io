@@ -1,0 +1,183 @@
+/* =========================
+   PERFIL DE USUARIO
+========================= */
+
+body {
+    background-color: #f4f7fb;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+
+h1 {
+    text-align: center;
+    margin: 30px 0 20px;
+    color: #0077cc;
+    font-size: 2.2rem;
+}
+
+/* =========================
+   FOTO DE PERFIL
+========================= */
+
+#fotoPerfil {
+    display: block;
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    border: 4px solid #0077cc;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Input file */
+input[type="file"] {
+    display: block;
+    margin: 10px auto 30px;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+section {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+section h2 {
+    color: #0077cc;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+    text-align: center;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+section form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+section label {
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+section input,
+section select {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+section input:focus,
+section select:focus {
+    outline: none;
+    border-color: #0077cc;
+    box-shadow: 0 0 0 2px rgba(0,119,204,0.15);
+}
+
+/* Botón guardar */
+section button {
+    margin-top: 15px;
+    background: linear-gradient(135deg, #0077cc, #00b4d8);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+section button:hover {
+    background: linear-gradient(135deg, #005fa3, #0096c7);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   CHECKBOX GROUP
+========================= */
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 0.95rem;
+}
+
+.checkbox-group input {
+    margin-right: 8px;
+}
+
+/* =========================
+   BOTÓN REGRESAR
+========================= */
+
+.center-button {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.center-button button {
+    background-color: #444;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.center-button button:hover {
+    background-color: #000;
+    transform: scale(1.05);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.9rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+    section {
+        margin: 0 15px 30px;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    #fotoPerfil {
+        width: 130px;
+        height: 130px;
+    }
+}

@@ -1,0 +1,246 @@
+/* =========================
+   BODY Y TIPOGRAFÍA
+========================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* =========================
+   ENCABEZADOS
+========================= */
+h1, h2 {
+    text-align: center;
+    font-weight: 500;
+    color: #222;
+    margin: 1rem 0;
+}
+
+/* 🔹 Títulos panel admin más grandes y azul */
+header h1 {
+    font-size: 2.5rem;
+    color: #007bff;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #222;
+}
+
+/* =========================
+   ENCABEZADO GLOBAL
+========================= */
+header {
+    width: 100%;               /* cubre todo el ancho */
+    background-color: #007bff; /* azul uniforme */
+    padding: 20px 0;           /* espacio arriba y abajo */
+    color: white;              /* texto en blanco */
+    text-align: center;        /* centra el texto */
+    box-sizing: border-box;    /* incluye padding en el ancho */
+}
+
+header h1, header h2 {
+    margin: 0;
+    color: white;
+}
+
+/* Si quieres, un efecto moderno */
+header h1 {
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+
+/* =========================
+   IMÁGENES
+========================= */
+img {
+    max-width: 60%;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 8px;
+}
+
+#fotoPerfil {
+    max-width: 200px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 50%;
+    border: 3px solid #ccc;
+}
+
+/* =========================
+   MENSAJE DE BIENVENIDA
+========================= */
+#mensaje-bienvenida {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 1rem;
+}
+
+/* =========================
+   BOTONES
+========================= */
+button, .btn {
+    display: inline-block;
+    margin: 1rem auto;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+}
+
+button:hover, .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Botones de acción específicos */
+.btn-editar {
+    background-color: #28a745;
+    color: white;
+}
+.btn-editar:hover {
+    background-color: #218838;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+    color: white;
+}
+.btn-eliminar:hover {
+    background-color: #c82333;
+}
+
+/* =========================
+   NAV
+========================= */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background-color: #eee;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #0056b3;
+}
+
+/* =========================
+   TABLAS
+========================= */
+.tabla-usuarios {
+    width: 90%;
+    max-width: 1000px;
+    margin: 1rem auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+
+    /* Contorno visible */
+    border: 2px solid #007bff;
+}
+
+.tabla-usuarios th, .tabla-usuarios td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    border-right: 1px solid #007bff;
+}
+
+.tabla-usuarios th:last-child,
+.tabla-usuarios td:last-child {
+    border-right: none;
+}
+
+.tabla-usuarios th {
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+}
+
+.tabla-usuarios tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabla-usuarios tr:hover {
+    background-color: #e6f0ff;
+}
+
+.tabla-usuarios a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.tabla-usuarios a:hover {
+    color: #0056b3;
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+.form-admin {
+    width: 90%;
+    max-width: 500px;
+    margin: 1rem auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.form-admin input,
+.form-admin select {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.form-admin button {
+    width: 50%;
+}
+
+
+
